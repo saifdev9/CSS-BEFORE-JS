@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "css-before-js",
+  "description": "The CSS before JS skill for Claude",
+  "owner": {
+    "name": "saifdev9",
+    "url": "https://github.com/saifdev9"
+  },
+  "plugins": [
+    {
+      "name": "css-before-js",
+      "description": "Stops Claude from writing JavaScript for UI behaviour that HTML, CSS, Tailwind or shadcn/ui already handles: accordions, modals, dropdowns, tooltips, scroll effects, form states and responsive layout.",
+      "source": "./",
+      "category": "development",
+      "homepage": "https://github.com/saifdev9/CSS-BEFORE-JS"
+    }
+  ]
+}

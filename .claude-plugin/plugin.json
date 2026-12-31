@@ -1,0 +1,22 @@
+{
+  "name": "css-before-js",
+  "description": "If HTML, CSS, Tailwind or shadcn/ui can do a UI job, Claude does not write JavaScript for it. For React, Next.js, Vue, Svelte, Angular and Astro.",
+  "version": "1.0.0",
+  "author": {
+    "name": "saifdev9",
+    "url": "https://github.com/saifdev9"
+  },
+  "homepage": "https://github.com/saifdev9/CSS-BEFORE-JS",
+  "repository": "https://github.com/saifdev9/CSS-BEFORE-JS",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "react",
+    "nextjs",
+    "tailwind",
+    "shadcn",
+    "css",
+    "frontend"
+  ]
+}
